@@ -1,0 +1,471 @@
+/* =====================================
+   Common Styles
+===================================== */
+
+:root {
+    --primary-color: #0f766e;
+    --secondary-color: #f59e0b;
+    --dark-color: #163b3b;
+    --text-color: #475569;
+    --light-color: #f0fdfa;
+    --white-color: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    background-color: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =====================================
+   Navigation Bar
+===================================== */
+
+.header {
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px #0000000d;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 90px;
+    gap: 20px;
+}
+
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo-image {
+    display: block;
+    width: 180px;
+    height: 75px;
+    object-fit: contain;
+}
+
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+
+/* =====================================
+   Buttons
+===================================== */
+
+.primary-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: #115e59;
+    color: white;
+}
+
+.outline-btn {
+    display: inline-block;
+    padding: 11px 24px;
+    border: 1px solid white;
+    color: white;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.outline-btn:hover {
+    background-color: white;
+    color: var(--primary-color);
+}
+
+
+/* =====================================
+   Homepage Hero Section
+===================================== */
+
+.hero {
+    position: relative;
+    min-height: calc(100vh - 90px);
+    width: 100%;
+    overflow: hidden;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 8%;
+
+    background-color: var(--dark-color);
+}
+
+
+/* =====================================
+   Background Video
+===================================== */
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+/* =====================================
+   Dark Overlay
+===================================== */
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.15)
+    );
+
+    z-index: 1;
+}
+
+
+/* =====================================
+   Hero Content
+===================================== */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 700px;
+    color: white;
+}
+
+.hero-content .hero-label {
+    color: #fcd34d;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+/* =====================================
+   Tablet Responsive Design
+===================================== */
+
+@media screen and (max-width: 992px) {
+
+    html {
+        scroll-padding-top: 170px;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .logo-image {
+        width: 160px;
+        height: 65px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+}
+
+
+/* =====================================
+   Mobile Responsive Design
+===================================== */
+
+@media screen and (max-width: 576px) {
+
+    html {
+        scroll-padding-top: 210px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo-image {
+        width: 140px;
+        height: 60px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 530px;
+        padding: 40px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+}
+
+
+/* =====================================
+   Reduced Motion Accessibility
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-video {
+        display: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+/* Trip Planner Section */
+
+.trip-planner {
+    position: relative;
+    z-index: 3;
+    margin-top: -65px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px #0000001a;
+}
+
+.trip-planner h2 {
+    color: #163b3b;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.trip-planner small {
+    display: block;
+    font-size: 12px;
+    margin-top: 15px;
+    color: #475569;
+}
+
+
+/* Planner Form - CSS Grid */
+
+.planner-form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    align-items: end;
+    gap: 15px;
+}
+
+
+/* Form Fields */
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.form-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #163b3b;
+}
+
+.form-field input,
+.form-field select {
+    width: 100%;
+    height: 46px;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: white;
+    color: #475569;
+    font-size: 14px;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+    outline: none;
+    border-color: #0f766e;
+}
+
+
+/* Browse Trips Button */
+
+.planner-form .primary-btn {
+    display: inline-block;
+    background-color: #0f766e;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.planner-form .primary-btn:hover {
+    background-color: #115e59;
+}
+
+
+/* Tablet Responsive Design */
+
+@media screen and (max-width: 992px) {
+
+    .planner-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .planner-form .primary-btn {
+        grid-column: span 2;
+    }
+
+}
+
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 576px) {
+
+    .trip-planner {
+        width: 92%;
+        padding: 20px;
+        margin-top: -40px;
+    }
+
+    .trip-planner h2 {
+        font-size: 22px;
+    }
+
+    .planner-form {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-form .primary-btn {
+        grid-column: auto;
+    }
+
+}
