@@ -1,0 +1,544 @@
+:root {
+    --primary-color: #0f766e;
+    --dark-color: #163b3b;
+    --text-color: #475569;
+    --white-color: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    background-color: white;
+    line-height: 1.6;
+}
+
+
+/* ================= CONTACT SECTION ================= */
+
+.contact-section {
+    background-color: #e6f5f2;
+
+    background-image:
+        linear-gradient(
+            rgba(230, 245, 242, 0.75),
+            rgba(230, 245, 242, 0.75)
+        ),
+        url("https://res.cloudinary.com/utiuwdvz/image/upload/f_auto/q_auto/photo-1553697388-94e804e2f0f6.avif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 60px 6%;
+}
+
+
+/* Contact Grid */
+
+.contact-grid {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+    gap: 60px;
+}
+
+
+/* Contact Information */
+
+.contact-info .subtitle {
+    color: #0f766e;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-info h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #163b3b;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: #334155;
+    margin-bottom: 20px;
+}
+
+.contact-info i {
+    color: #0f766e;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+
+/* Contact Form */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background-color: white;
+
+    padding: 30px;
+    border-radius: 15px;
+    gap: 10px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+}
+
+.contact-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 14px;
+    color: #475569;
+
+    margin-bottom: 5px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #99f6e4;
+    border-color: #0f766e;
+}
+
+
+/* Send Enquiry Button */
+
+.contact-form .primary-btn {
+    background-color: #0f766e;
+    color: white;
+
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form .primary-btn:hover {
+    background-color: #115e59;
+}
+
+/* .contact-form small {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+}
+ */
+
+/* ================= FOOTER ================= */
+
+.footer {
+    width: 100%;
+    background-color: #ffffff;
+    color: #475569;
+
+    padding-top: 45px;
+    margin-top: 40px;
+
+    border-top: 1px solid #e2e8f0;
+}
+
+
+/* Main Four Column Layout */
+
+.footer-grid {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1.2fr 1.3fr;
+
+    gap: 40px;
+    align-items: start;
+}
+
+
+/* Footer Logo */
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.footer-logo img {
+    width: 200px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+/* About Section */
+
+.footer-about p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #64748b;
+
+    margin: 12px 0 20px;
+}
+
+.footer h3 {
+    font-size: 18px;
+    color: #123b3b;
+    margin-bottom: 20px;
+}
+
+
+/* ================= REALISTIC SOCIAL MEDIA ICONS ================= */
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.footer-social a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    background-color: white;
+    border-radius: 10px;
+    text-decoration: none;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.footer-social img {
+    width: 38px;
+    height: 38px;
+
+    object-fit: contain;
+}
+
+
+/* Social Media Hover Effect */
+
+.footer-social a:hover {
+    transform: translateY(-5px) scale(1.12);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.footer-about .social-name {
+    color: #d97706;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+
+/* ================= FOOTER LINKS ================= */
+
+.footer-column h3 {
+    margin-bottom: 20px;
+}
+
+.footer-column a {
+    display: block;
+
+    color: #64748b;
+    font-size: 14px;
+    text-decoration: none;
+
+    margin-bottom: 14px;
+
+    transition: color 0.3s ease,
+                padding-left 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #0f766e;
+    padding-left: 5px;
+}
+
+
+/* ================= FOOTER CONTACT ================= */
+
+.footer-contact p {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 10px;
+
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact i {
+    color: #0f766e;
+    margin-top: 4px;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+
+/* ================= NEWSLETTER ================= */
+
+.footer-newsletter {
+    width: 90%;
+    max-width: 1250px;
+
+    margin: 45px auto 0;
+    padding: 30px;
+
+    background-color: #e8f5f2;
+
+    border: 1px solid #d1e9e3;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 25px;
+}
+
+.newsletter-text h3 {
+    color: #123b3b;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.newsletter-text p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+.footer-subscribe {
+    display: flex;
+    gap: 10px;
+    width: 50%;
+}
+
+.footer-subscribe input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 14px 16px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+.footer-subscribe input:focus {
+    outline: 2px solid #99f6e4;
+    border-color: #0f766e;
+}
+
+.footer-subscribe button {
+    padding: 14px 24px;
+
+    background-color: #0f766e;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.footer-subscribe button:hover {
+    background-color: #115e59;
+}
+
+
+/* ================= COPYRIGHT ================= */
+
+.footer-bottom {
+    width: 90%;
+    max-width: 1250px;
+
+    margin: 35px auto 0;
+    padding: 22px 0;
+
+    border-top: 1px solid #e2e8f0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    font-size: 13px;
+    color: #64748b;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.footer-legal {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom a {
+    color: #64748b;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+    color: #0f766e;
+}
+
+.footer-bottom .back-top {
+    color: #0f766e;
+    font-weight: 600;
+}
+
+
+/* ================= TABLET RESPONSIVE ================= */
+
+@media screen and (max-width: 992px) {
+
+    .contact-grid {
+        gap: 30px;
+    }
+
+    .contact-info h2 {
+        font-size: 34px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .footer-newsletter {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-subscribe {
+        width: 100%;
+    }
+
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media screen and (max-width: 576px) {
+
+    .contact-section {
+        padding: 40px 20px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-info h2 {
+        font-size: 30px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-logo img {
+        width: 170px;
+    }
+
+    .footer-social {
+        gap: 10px;
+    }
+
+    .footer-social a {
+        width: 40px;
+        height: 40px;
+    }
+
+    .footer-social img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .footer-newsletter {
+        padding: 20px;
+    }
+
+    .footer-subscribe {
+        flex-direction: column;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-legal {
+        justify-content: center;
+        gap: 12px;
+    }
+
+}
