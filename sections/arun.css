@@ -1,0 +1,542 @@
+/* =====================================
+   TOUR PACKAGES SECTION
+===================================== */
+
+.tour_packages,
+.tour_packages * {
+    box-sizing: border-box;
+}
+
+.tour_packages {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 20px 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1b2b34;
+}
+
+
+/* Section Heading */
+
+.tour_packages .heads {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.tour_packages .eyebrow {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #0f8a6d;
+    margin-bottom: 8px;
+}
+
+.tour_packages h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #12303a;
+    margin: 0 0 12px;
+}
+
+.tour_packages .subtitle {
+    font-size: 13px;
+    color: #555f66;
+    margin: 0;
+}
+
+
+/* Tour Cards Grid */
+
+.tour_packages .card_items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+
+/* Tour Card */
+
+.tour_packages .card {
+    background-color: #ffffff;
+    border: 1px solid #e6eaec;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+.tour_packages .card_img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease-in-out;
+}
+
+.tour_packages .card_img:hover {
+    transform: scale(1.05);
+}
+
+.tour_packages .card_body {
+    padding: 16px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+
+/* Tour Category */
+
+.tour_packages .span {
+    align-self: flex-start;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background-color: #c9f5ea;
+    color: #14594a;
+    margin-bottom: 10px;
+}
+
+.tour_packages .card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #12202a;
+    margin: 0 0 8px;
+}
+
+.tour_packages .duration,
+.tour_packages .includes {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #3d6a8a;
+    margin: 0;
+}
+
+.tour_packages .includes {
+    margin-bottom: 8px;
+}
+
+.tour_packages .rating {
+    font-size: 13px;
+    color: #f5b301;
+    margin: 0 0 14px;
+}
+
+.tour_packages .rating span {
+    color: #3d4a52;
+    font-weight: 600;
+}
+
+
+/* Tour Price */
+
+.tour_packages .price_bar {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid #eef1f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tour_packages .price_bar small {
+    font-size: 10px;
+    color: #6b767c;
+}
+
+.tour_packages h4 {
+    font-size: 18px;
+    color: #145a4a;
+    margin: 0;
+}
+
+.tour_packages .enquire {
+    background-color: #3d8249;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 999px;
+    transition: background-color 0.2s;
+}
+
+.tour_packages .enquire:hover {
+    background-color: #194d20;
+}
+
+
+/* =====================================
+   HOTELS AND STAYS SECTION
+===================================== */
+
+#hotels,
+#hotels * {
+    box-sizing: border-box;
+}
+
+#hotels {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f4f8fa;
+    color: #1c2b33;
+}
+
+
+/* Hotel Banner */
+
+#hotels .hotels_banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    height: 500px;
+    padding: 0 16px;
+    background-image: url("https://i0.wp.com/theluxurytravelexpert.com/wp-content/uploads/2023/06/joali-being-maldives.jpeg?ssl=1");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#hotels .hotel_heading {
+    margin: 0;
+    text-align: center;
+    color: #ffffff;
+    font-size: clamp(32px, 6vw, 60px);
+    font-family: Roboto, Arial, sans-serif;
+}
+
+#hotels .search_bar {
+    width: min(60vw, 700px);
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 30px;
+}
+
+#hotels .search_logo {
+    margin: 10px;
+    height: 30px;
+    width: 30px;
+}
+
+#hotels .search_text {
+    color: gray;
+    font-size: 18px;
+}
+
+
+/* Hotel Section Heading */
+
+#hotels .hotel_section {
+    padding: 40px 16px 56px;
+}
+
+#hotels .hotel_top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 28px;
+}
+
+#hotels .eyebrow {
+    margin: 0 0 6px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #0f766e;
+    font-weight: 600;
+}
+
+#hotels .hotel_top h2 {
+    margin: 0 0 10px;
+    font-size: 34px;
+    color: #0b3b3c;
+}
+
+#hotels .subtitle {
+    margin: 0 0 22px;
+    font-size: 13px;
+    color: #6b7780;
+}
+
+
+/* Hotel Navigation */
+
+#hotels .hotel_nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin: 0 0 20px;
+    padding: 0;
+}
+
+#hotels .hotel_nav li {
+    list-style: none;
+    padding: 8px 28px;
+    border: 1px solid #dfe6ea;
+    border-radius: 30px;
+    background-color: #ffffff;
+    color: #0b7285;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#hotels .hotel_nav li:hover {
+    background-color: #e6fbf5;
+    border-color: #b8ecdc;
+}
+
+#hotels .nav_a {
+    color: #0b7285;
+    text-decoration: none;
+}
+
+#hotels .note {
+    margin: 0;
+    font-size: 11px;
+    color: #6b7780;
+}
+
+
+/* Hotel Cards Grid */
+
+#hotels .card_items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Hotel Card */
+
+#hotels .hotel_card {
+    background-color: #ffffff;
+    border: 1px solid #e6eaec;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+#hotels .img_wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+#hotels .hotel_img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease-in-out;
+}
+
+#hotels .hotel_img:hover {
+    transform: scale(1.05);
+}
+
+#hotels .badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #ffffff;
+    color: #0b7285;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+#hotels .card_body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 16px 18px 20px;
+}
+
+#hotels .card_title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+#hotels .card_title h3 {
+    margin: 0;
+    font-size: 19px;
+    color: #0b3b3c;
+}
+
+#hotels .rating_badge {
+    background-color: #0f766e;
+    color: #ffffff;
+    padding: 4px 9px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+#hotels .location {
+    margin: 8px 0 6px;
+    font-size: 12px;
+    color: #6b7780;
+}
+
+#hotels .pin {
+    font-size: 11px;
+}
+
+#hotels .desc {
+    margin: 0 0 14px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #55616a;
+}
+
+
+/* Hotel Facilities */
+
+#hotels .provide_title {
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: #0b3b3c;
+}
+
+#hotels .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+#hotels .chip {
+    background-color: #e6fbf5;
+    border: 1px solid #b8ecdc;
+    color: #0f766e;
+    font-size: 10.5px;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+
+/* Nearby Tourist Places */
+
+#hotels .nearby {
+    background-color: #f4f8fa;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 11px;
+    color: #55616a;
+    margin-bottom: 14px;
+}
+
+#hotels .nearby h5 {
+    margin: 0 0 6px;
+    font-size: 12px;
+    color: #1c2b33;
+}
+
+#hotels .nearby p {
+    margin: 3px 0;
+}
+
+
+/* Hotel Price */
+
+#hotels .price {
+    margin-top: auto;
+}
+
+#hotels .price small {
+    display: block;
+    font-size: 11px;
+    color: #6b7780;
+}
+
+#hotels .price strong {
+    font-size: 20px;
+    color: #0f766e;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .tour_packages .card_items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #hotels .card_items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .tour_packages .card_items {
+        grid-template-columns: 1fr;
+    }
+
+    .tour_packages h2 {
+        font-size: 26px;
+    }
+
+    #hotels .card_items {
+        grid-template-columns: 1fr;
+    }
+
+    #hotels .hotels_banner {
+        height: 380px;
+    }
+
+    #hotels .hotel_top h2 {
+        font-size: 26px;
+    }
+
+    #hotels .search_bar {
+        width: 90%;
+    }
+
+    #hotels .search_text {
+        font-size: 14px;
+    }
+
+    #hotels .hotel_nav {
+        gap: 8px;
+    }
+
+    #hotels .hotel_nav li {
+        padding: 8px 16px;
+    }
+
+}
