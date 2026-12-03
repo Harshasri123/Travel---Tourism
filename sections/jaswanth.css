@@ -1,0 +1,157 @@
+/* =====================================
+   ABOUT US SECTION
+===================================== */
+
+#about {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 80px 25px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+
+/* Section Heading */
+
+#about .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#about .subtitle {
+    color: #0f766e;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+#about .section-heading h2 {
+    color: #163b3b;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+#about .section-heading p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* Benefits Grid */
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+
+/* Benefit Cards */
+
+.benefit-card {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 35px 25px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* Small Realistic Icons */
+
+.benefit-card .benefit-icon {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 25px;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* Card Heading */
+
+.benefit-card h3 {
+    color: #163b3b;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+
+/* Card Description */
+
+.benefit-card p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* Hover Effect */
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    border-color: #0f766e;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.benefit-card:hover .benefit-icon {
+    transform: scale(1.15);
+}
+
+
+/* Tablet Responsive Design */
+
+@media screen and (max-width: 992px) {
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 576px) {
+
+    #about {
+        padding: 45px 15px;
+    }
+
+    #about .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .benefit-card {
+        padding: 20px 12px;
+    }
+
+    .benefit-card .benefit-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .benefit-card h3 {
+        font-size: 17px;
+    }
+
+    .benefit-card p {
+        font-size: 13px;
+    }
+
+}
